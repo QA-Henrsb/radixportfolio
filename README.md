@@ -222,11 +222,11 @@ Results should be populated after executing the scenarios against the Radix cont
 | Metric | Smoke | Load |
 |---|---:|---:|
 | Maximum VUs | 1 | 5 |
-| HTTP Requests | _to be filled_ | _to be filled_ |
-| Successful Checks | _to be filled_ | _to be filled_ |
-| HTTP Failure Rate | _to be filled_ | _to be filled_ |
-| Average Response Time | _to be filled_ | _to be filled_ |
-| p95 | _to be filled_ | _to be filled_ |
+| HTTP Requests | 3 | 98 |
+| Successful Checks | 9/9 (100%) | 294/294 (100%) |
+| HTTP Failure Rate | 0.00% | 0.00% |
+| Average Response Time | 59.96 ms | 49.35 ms |
+| p95 | 80.95 ms | 67.80 ms |
 
 ### Running the Performance Tests
 
