@@ -61,12 +61,13 @@ radix - portfolio/
 │       ├── smoke.js
 │       └── load.js
 │
-├── .github/
+├── .github/ (out of scope)
 │   └── workflows/
 │       └── tests.yml
 │
 ├── playwright.config.ts
 ├── package.json
+├── tsconfig.json
 └── README.md
 ```
 
