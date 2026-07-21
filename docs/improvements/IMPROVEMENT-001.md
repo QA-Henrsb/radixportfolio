@@ -59,7 +59,11 @@ Acceptance Criteria
 Note: This item is classified as an improvement rather than a defect. Whether the dates represent genuinely overdue reviews should be confirmed with the Legal / Data Protection and Information Security teams, who own the actual review schedule.
 
 Evidences:
+
 ![Security Policies 2024](image.png)
+
 ![Privacy Warning LGPD](image-1.png)
+
 ![Cookies](image-2.png)
+
 ![Privacy Candidates](image-3.png)
